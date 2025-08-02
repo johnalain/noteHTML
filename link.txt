@@ -1,0 +1,133 @@
+https://youtu.be/zTjRZNkhiEU
+https://github.com/hiteshchoudhary githubhitash
+**********show hidden folder*************
+michelkadi@mss-MacBook gittraining % cd gitone
+michelkadi@mss-MacBook gitone % ls -la
+total 0
+drwxr-xr-x  2 michelkadi  staff   64 Aug  2 11:19 .
+drwxr-xr-x  6 michelkadi  staff  192 Aug  2 11:19 ..
+michelkadi@mss-MacBook gitone % 
+******************************************
+********** create branch *****************
+michelkadi@mss-MacBook gittraining % git config --global init.defaultbranch master
+michelkadi@mss-MacBook gittraining % git status
+On branch master
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        gitone/
+        link.txt
+**************************************************************
+michelkadi@mss-MacBook gittraining % cd gitone
+michelkadi@mss-MacBook gitone % ls -la
+total 0
+drwxr-xr-x   3 michelkadi  staff   96 Aug  2 11:31 .
+drwxr-xr-x   7 michelkadi  staff  224 Aug  2 11:33 ..
+drwxr-xr-x  10 michelkadi  staff  320 Aug  2 11:31 .git hidden folder created 
+*************************************************
+michelkadi@mss-MacBook gitone % cd .git
+michelkadi@mss-MacBook .git % ls
+HEAD            config          hooks           objects
+branches        description     info            refs
+dont do anything manually to these folders
+*************************************************
+https://youtu.be/zTjRZNkhiEU?t=1202 continue here
+
+working directory --> git add --> staging area --> git commit --> (make a checkpoint)repo --> git push -->github
+**************************************************
+michelkadi@mss-MacBook gitone % git add textone.txt
+michelkadi@mss-MacBook gitone % git status
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   textone.txt
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        testtwo.txt
+*****************************************************************
+michelkadi@mss-MacBook gitone % git commit -m "add file one"
+[master (root-commit) 153954f] add file one
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 textone.txt
+ ****************************************************************
+ michelkadi@mss-MacBook gitone % git status
+On branch master
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        testtwo.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+******************************************************************************
+https://youtu.be/zTjRZNkhiEU?t=1922 git lens install init
+
+michelkadi@mss-MacBook gitone % git add testtwo.txt
+michelkadi@mss-MacBook gitone % git status
+On branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   testtwo.txt
+
+michelkadi@mss-MacBook gitone % git commit -m "first commit"
+[master c1e9004] first commit
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 testtwo.txt
+michelkadi@mss-MacBook gitone % 
+**************************************************************
+michelkadi@mss-MacBook gitone % git log
+commit c1e9004a08d79b48075a41ee74770c66a45b82bc (HEAD -> master)
+Author: michelkadie <johnalain572@gmail.com>
+Date:   Sat Aug 2 17:16:14 2025 +0300
+
+    first commit
+
+commit 153954f5077b9e7f4cffeb6155d9e2a12b0e2f9d
+Author: michelkadie <johnalain572@gmail.com>
+Date:   Sat Aug 2 16:46:49 2025 +0300
+
+    add file one
+:...skipping...
+commit c1e9004a08d79b48075a41ee74770c66a45b82bc (HEAD -> master)
+Author: michelkadie <johnalain572@gmail.com>
+Date:   Sat Aug 2 17:16:14 2025 +0300
+
+    first commit
+
+commit 153954f5077b9e7f4cffeb6155d9e2a12b0e2f9d
+Author: michelkadie <johnalain572@gmail.com>
+Date:   Sat Aug 2 16:46:49 2025 +0300
+
+    add file one
+~
+michelkadi@mss-MacBook gitone % 
+************************************************
+michelkadi@mss-MacBook gitone % git log --oneline
+c1e9004 (HEAD -> master) first commit
+153954f add file onemichelkadi@mss-MacBook gitone % git log --oneline
+c1e9004 (HEAD -> master) first commit
+153954f add file one
+========= atomic commit =======
+keep commits centric to one feature , one component, one bug fix
+focused on one thing
+
+****************************************************
+michelkadi@mss-MacBook gitone % git config --global user.name "rita josephine"
+michelkadi@mss-MacBook gitone % git log
+commit c1e9004a08d79b48075a41ee74770c66a45b82bc (HEAD -> master)
+Author: michelkadie <johnalain572@gmail.com>
+Date:   Sat Aug 2 17:16:14 2025 +0300
+
+    first commit
+
+commit 153954f5077b9e7f4cffeb6155d9e2a12b0e2f9d
+Author: michelkadie <johnalain572@gmail.com>
+Date:   Sat Aug 2 16:46:49 2025 +0300
+
+    add file one
+michelkadi@mss-MacBook gitone % git config --global user.email "john@gmail.com"
+https://youtu.be/zTjRZNkhiEU?t=2903 continue here
