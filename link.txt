@@ -131,3 +131,71 @@ Date:   Sat Aug 2 16:46:49 2025 +0300
     add file one
 michelkadi@mss-MacBook gitone % git config --global user.email "john@gmail.com"
 https://youtu.be/zTjRZNkhiEU?t=2903 continue here
+
+***************************************************************
+michelkadi@mss-MacBook gitone % git status
+On branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   .gitignore
+        new file:   testthree.txt
+
+michelkadi@mss-MacBook gitone % git restore --staged testthree.txt
+michelkadi@mss-MacBook gitone % git status
+On branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   .gitignore
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        testthree.txt
+******************************************************************
+michelkadi@mss-MacBook gitone % git add .
+michelkadi@mss-MacBook gitone % git status
+On branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   .gitignore
+        new file:   testthree.txt
+
+michelkadi@mss-MacBook gitone % git commit -m "michel"
+[master f5f97a9] michel
+ 2 files changed, 2 insertions(+)
+ create mode 100644 .gitignore
+ create mode 100644 testthree.txt
+ ******************************************************
+ michelkadi@mss-MacBook gitone % git log --oneline
+f5f97a9 (HEAD -> master) michel
+c1e9004 first commit
+153954f add file one
+*********************** RESET COMMIT **********************************
+michelkadi@mss-MacBook gitone % git log --oneline
+f5f97a9 (HEAD -> master) michel
+c1e9004 first commit
+153954f add file one
+michelkadi@mss-MacBook gitone % git reset --hard HEAD~1
+HEAD is now at c1e9004 first commit
+michelkadi@mss-MacBook gitone % git log --oneline
+c1e9004 (HEAD -> master) first commit
+153954f add file one
+*******************************************************
+https://youtu.be/zTjRZNkhiEU?t=3404 continue here
+********************************************************
+michelkadi@mss-MacBook ~ % cat .gitconfig
+[credential]
+        helper = osxkeychain
+[user]
+        name = rita josephine
+        email = john@gmail.com
+[filter "lfs"]
+        clean = git-lfs clean -- %f
+        smudge = git-lfs smudge -- %f
+        process = git-lfs filter-process
+        required = true
+[init]
+        defaultbranch = master
+*******************************************
+https://youtu.be/zTjRZNkhiEU?t=3574 continue
+*******************************************
+https://youtu.be/zTjRZNkhiEU?t=4063 branches
